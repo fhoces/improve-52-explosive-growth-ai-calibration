@@ -1,0 +1,13 @@
+row	column	target	rule	place in the paper (arXiv v3)
+A_printed	C	1.5e5	band4+round2	equation 5, PDF page 5; Appendix D last line, PDF page 27 (MAIN)
+A_printed	s_star	0.2	band4+round1	equation 8, PDF page 6
+A_printed	A	2337	band4	Appendix D, PDF page 26
+A_printed_B_rounded_2_digits	B	0.54	round2	equation 23, PDF page 26
+A_printed_B_rounded_2_digits	A_times_B	1262	band4	equation 24, PDF page 26
+A_printed_B_rounded_2_digits	bound_s_c	2.38e-4	band4	bound below equation 24, PDF page 26
+A_printed	bound_s_c	2.38e-4	band4	same, without intermediate rounding
+B_public	C	1.5e5	band4+round2	public-data chain against equation 5 (MAIN for level 7)
+B_public	s_star	0.2	band4+round1	public-data chain against equation 8
+B_public	K	7e13	band4	capital stock 2019, about 70 trillion USD in 2017 prices, Appendix D, PDF page 26 (input check)
+B_public	Y	2e13	band4	real GDP 2019, about 20 trillion 2017 USD, Appendix D, PDF page 26 (input check)
+B_public	L	1.875e8	band4	150 million nonfarm employees over 0.8, Appendix D, PDF page 26 (input check)

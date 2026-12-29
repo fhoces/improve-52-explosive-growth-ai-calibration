@@ -1,0 +1,10 @@
+choice	option taken	place in the paper
+depreciation	zero	Appendix D, simplification delta << g_y, PDF page 26; footnote 4, PDF page 6
+share of investment in AI f	alpha (the paper's optimum, checked by grid search)	Appendix D, PDF page 26
+employment L, route A	1.8e8 from the calibration equation (not Table 2's 165M, not 150M/0.8)	Appendix D, PDF page 26; Table 2, PDF page 6
+AI worker cost c	1.5e4 as printed (3e22 / 2e18)	Section 2.2, PDF page 6
+rounding of the factor 0.54	none in the main number; the paper's rounding run beside it	Appendix D, equation 23, PDF page 26
+K, route B	RKNANPUSA666NRUG, 2019, release of 15 July 2024 (Penn World Table 10.01, millions of 2017 USD); the current release is in 2021 USD	FRED link and '2017 prices', PDF page 26
+L, route B	PAYEMS mean of the 12 months of 2019, divided by 0.8	Appendix D text and FRED link, PDF page 26
+Y, route B	GDPC1 mean of the 4 quarters of 2019, chained 2017 dollars, current vintage	FRED link on PDF page 26
+alpha, threshold 0.3	as printed (assumption, definition)	Table 2, section 2.2

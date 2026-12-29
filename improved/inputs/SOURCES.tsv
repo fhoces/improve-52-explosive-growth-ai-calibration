@@ -1,0 +1,9 @@
+file	public address	date	sha256
+GDPC1.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1	2026-12-28	f7b5194e63855ae6fa2b9aa7283ada764d3f1437884ab89dbafca4e13f1e0f79
+PAYEMS.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS	2026-12-28	29bdd624081ff5b8fbe062c0ef67afc6107c523b4d42407e6f10f089d2b12ad1
+RGDPNAUSA666NRUG.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=RGDPNAUSA666NRUG (current release, Penn World Table 11.0, millions of 2021 US dollars; not used)	2026-12-28	0546f195300d71d88d5da242160e268297cdd6b776bc86743a6ef27cfb76e1d3
+RKNANPUSA666NRUG.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=RKNANPUSA666NRUG (current release, Penn World Table 11.0, millions of 2021 US dollars; diagnostic only)	2026-12-28	7b98a6d0c72664837f1013bc4ff48692e32d2964350366058c831bf547a7b264
+PAYEMS-notes.txt	https://fred.stlouisfed.org/series/PAYEMS (notes, one sentence)	2026-12-28	6fb2011a5e24bd98efdaa3704443c7b9c8da68ee2243d71de4c6e620e124f388
+printed.tsv	values typed from arXiv:2309.11690v3, https://arxiv.org/abs/2309.11690v3	2026-12-28	f8915a40bea5891dfd4ed504a22ae34afe4c38da6718d8c3d1f5a2ccc98e60d0
+RKNANPUSA666NRUG_20240715.csv	https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RKNANPUSA666NRUG&vintage_date=2024-07-15 (Penn World Table 10.01, millions of 2017 US dollars)	2026-12-28	031dcb9e469d5832282633972ffd2ffabfb1828e5035254459a52b7e97111ddc
+RGDPNAUSA666NRUG_20240715.csv	https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RGDPNAUSA666NRUG&vintage_date=2024-07-15 (Penn World Table 10.01, millions of 2017 US dollars)	2026-12-28	262da5527da4bbdaa8173d12638eb21f575681af2090f43bd53501f2c06ad7a0

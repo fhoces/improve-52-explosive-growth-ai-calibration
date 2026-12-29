@@ -1,0 +1,18 @@
+PASSED	A_printed.C	ours 151552	paper 1.5e5	rule band4+round2	equation 5, PDF page 5; Appendix D last line, PDF page 27 (MAIN)
+PASSED	A_printed.s_star	ours 0.198094	paper 0.2	rule band4+round1	equation 8, PDF page 6
+PASSED	A_printed.A	ours 2337.81	paper 2337	rule band4	Appendix D, PDF page 26
+PASSED	A_printed_B_rounded_2_digits.B	ours 0.54	paper 0.54	rule round2	equation 23, PDF page 26
+PASSED	A_printed_B_rounded_2_digits.A_times_B	ours 1262.42	paper 1262	rule band4	equation 24, PDF page 26
+PASSED	A_printed_B_rounded_2_digits.bound_s_c	ours 0.000237639	paper 2.38e-4	rule band4	bound below equation 24, PDF page 26
+PASSED	A_printed.bound_s_c	ours 0.000236378	paper 2.38e-4	rule band4	same, without intermediate rounding
+PASSED	B_public.C	ours 152951	paper 1.5e5	rule band4+round2	public-data chain against equation 5 (MAIN for level 7)
+PASSED	B_public.s_star	ours 0.196824	paper 0.2	rule band4+round1	public-data chain against equation 8
+PASSED	B_public.K	ours 6.90595e+13	paper 7e13	rule band4	capital stock 2019, about 70 trillion USD in 2017 prices, Appendix D, PDF page 26 (input check)
+PASSED	B_public.Y	ours 2.07157e+13	paper 2e13	rule band4	real GDP 2019, about 20 trillion 2017 USD, Appendix D, PDF page 26 (input check)
+PASSED	B_public.L	ours 1.88631e+08	paper 1.875e8	rule band4	150 million nonfarm employees over 0.8, Appendix D, PDF page 26 (input check)
+PASSED	optimum f equals alpha (grid)	ours 0.7	compare 0.7
+PASSED	equation 20 at f=alpha equals closed form	ours 0.302887	compare 0.302887
+PASSED	simulated long-run growth equals closed form (0.5%)	ours 0.302887	compare 0.302887
+PASSED	c = 3e22 / 2e18 equals printed 1.5e4	ours 15000	compare 15000
+MAIN route A (inputs as printed): MATCH
+MAIN route B (public data chain): MATCH

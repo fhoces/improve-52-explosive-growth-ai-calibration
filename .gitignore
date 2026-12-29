@@ -1,0 +1,5 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*.csv
+improved/inputs/*-notes.txt

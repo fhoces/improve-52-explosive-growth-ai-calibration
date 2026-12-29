@@ -1,0 +1,17 @@
+name	value	role	place in the paper (arXiv v3)
+Y_2019	2e13	input, route A	Appendix D, calibration equation, PDF page 26 (US real GDP 2019, 2017 dollars)
+L_2019	1.8e8	input, route A	Appendix D, calibration equation, PDF page 26 (employed people 2019)
+K_2019	7e13	input, route A	Appendix D, calibration equation, PDF page 26 (US capital stock 2019, 2017 prices)
+alpha	0.7	assumption	Table 2 and Appendix D, PDF pages 6 and 26
+growth_threshold	0.3	definition	Section 2.2 and Appendix D, 30 percent a year
+brain_flop_per_year	3e22	value from Carlsmith 2020	Section 2.2, PDF page 6
+flop_per_dollar_year	2e18	authors' estimate	Section 2.2 and footnote 3, PDF page 6
+c_bar	1.5e4	printed result of brain_flop_per_year / flop_per_dollar_year	Section 2.2, equation 6, PDF page 6
+nonfarm_share	0.8	value the paper attributes to the FRED page	Appendix D, PDF page 26
+L_table2	1.65e8	diagnostic only	Table 2, PDF page 6
+L_nonfarm_text	1.5e8	diagnostic only (150 million nonfarm employees)	Appendix D, PDF page 26
+h100_flop_per_s	4e15	diagnostic only	footnote 3, PDF page 6
+h100_utilization	0.4	diagnostic only	footnote 3, PDF page 6
+h100_years	3	diagnostic only	footnote 3, PDF page 6
+h100_price	30000	diagnostic only	footnote 3, PDF page 6
+h100_energy	30000	diagnostic only	footnote 3, PDF page 6

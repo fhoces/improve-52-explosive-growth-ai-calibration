@@ -1,0 +1,7 @@
+CAUGHT	alpha 0.3 in place of 0.7	value 43139.8
+CAUGHT	growth threshold 0.03 in place of 0.3	value 4.06568e+06
+CAUGHT	PAYEMS left in thousands	value 1.52951e+08
+CAUGHT	capital stock in 2021 dollars (input check of K)	value 7.55656e+13
+CAUGHT	f = 0.5 in place of alpha	value 134745
+CAUGHT	exponent alpha in place of 1/alpha	value 345.521
+CAUGHT	missing GDPC1.csv stops	value 1

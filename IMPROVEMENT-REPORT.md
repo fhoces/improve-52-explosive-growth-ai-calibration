@@ -64,3 +64,7 @@ Python 3, standard library only. From the folder `improved/`: `python3 code/fetc
 
 ## 9. Files
 `improved/code/`: the model, the script that runs both routes, and the download of the public series. `improved/test/`: the printed targets, the checks and the planted errors. `improved/inputs/`: the list of sources with addresses and checksums, and the table of values printed in the paper. `improved/out/`: results, checks, choices and planted errors. The repository holds no data file.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.

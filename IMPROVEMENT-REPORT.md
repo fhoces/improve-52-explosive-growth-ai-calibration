@@ -5,8 +5,8 @@
 | Study | Explosive growth from AI automation: A review of the arguments |
 | Authors | Ege Erdil and Tamay Besiroglu, 2023 (revised 2024) |
 | Version used | arXiv:2309.11690v3, 15 July 2024, https://arxiv.org/abs/2309.11690v3 (v1 and v2 compared: same calculation) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 7 of 7: the main number runs again from public data and matches; mark "AI worker cost and alpha as printed (assumptions of the authors)" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 6 of 6: the main number runs again from public data and matches; mark "AI worker cost and alpha as printed (assumptions of the authors)" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.04 dollars at API list prices: 1.79 for the searches, the code and its checks and 2.25 for the second check and this repository |
